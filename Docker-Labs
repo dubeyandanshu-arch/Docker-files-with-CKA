@@ -4,6 +4,7 @@ Docker
 Lab 1: Creating an EC2 Instance in AWS and Installing Docker
 
 Task 1: Installing Docker on Ubuntu 22.04 operating system 
+on windows (https://docs.docker.com/desktop/setup/install/windows-install/) 
 
 sudo hostnamectl set-hostname docker
 sudo su
